@@ -1,3 +1,7 @@
+// name: Adwoa Serwah Owusu
+//id:20492028
+//title:PlaySelection
+//date: 22-09-2025
 import java.util.Scanner;
 
 public class PlayerSelection {
